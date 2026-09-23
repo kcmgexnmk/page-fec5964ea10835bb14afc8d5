@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "3b487ce1579080c89fc3b174",
+  "owner": "kcmgexnmk",
+  "repo": "page-fec5964ea10835bb14afc8d5",
+  "title": "HG云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "fec5964ea10835bb14afc8d5",
+      "a": "HG云",
+      "b": "2027官方最新地址导航",
+      "entity": "HG云",
+      "brand": "HG云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f9be09dcefcf5e2a006a5df35726b03d34f56f2dde800939378e83a2511fa72f",
+      "content": {
+        "primary_entity": "HG云",
+        "keyword1": "HG云",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，Windows、macOS、Android、iOS 与路由器均有对应订阅导入方式。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "访问 HG云 客户端页面下载对应版本，按指引导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置 HG云",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档方案，月付价格从 ¥15 到 ¥85，年付可享更优单价。支持多设备同时在线、流媒体解锁与专线加速，适配 Windows、macOS、Android、iOS 及路由器等常见客户端。",
+          "AI_FEATURES_INTRO": "围绕套餐额度、设备数量与订阅周期快速选定方案。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月含 100GB 流量与 3 台设备；旗舰版 ¥35/月含 300GB 与 5 台设备；团队版 ¥85/月含 1000GB 与 20 台设备。",
+          "AI_FEATURE_TEXT_2": "Windows、macOS、Android、iOS 与路由器均可导入订阅，按设备系统选择对应客户端版本。",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "三档套餐对比",
+          "AI_FEATURE_TITLE_2": "多平台客户端适配",
+          "AI_FEATURE_TITLE_3": "月付年付灵活周期",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "HG云 配置三步",
+          "AI_HERO_INTRO": "HG云海外加速器为跨境访问、流媒体与游戏场景提供多线路节点，套餐覆盖从个人到团队的不同用量，支持主流桌面与移动客户端订阅导入。",
+          "AI_HERO_SUBTITLE": "稳定线路与灵活套餐",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月 5 台设备",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月 1000GB 流量",
+          "AI_PLANS_INTRO": "三档套餐覆盖个人到团队需求，按流量与设备数选择：基础版 100GB、旗舰版 300GB、团队版 1000GB。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "按月度流量、设备数量和预算，从基础版、旗舰版或团队版中选定一档。",
+          "AI_STEP_TEXT_2": "对照设备系统检查客户端适配要求，确认订阅支持的接入方式。",
+          "AI_STEP_TEXT_3": "下载对应客户端，依照文档将订阅链接导入，完成节点选择与连接。",
+          "AI_STEP_TITLE_1": "确定套餐",
+          "AI_STEP_TITLE_2": "查看设备适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "HG云 海外加速选择",
+          "AI_FAQ_ANSWER_1": "HG云基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。多设备用户建议从旗舰版起步，若团队共用或设备较多可直接选择团队版。",
+          "AI_FAQ_ANSWER_2": "基础版为普通线路节点池，旗舰版包含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点与定制路由。玩游戏或对延迟敏感优先考虑旗舰版及以上。",
+          "AI_FAQ_ANSWER_3": "HG云套餐支持月付与年付，基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，按年付比按月付节省约两个月费用，适合打算长期使用的用户。",
+          "AI_FAQ_ANSWER_4": "可在 Windows、macOS、Android、iOS 及路由器设备上使用。下载对应客户端后，将订阅链接导入客户端并更新节点列表即可连接。",
+          "AI_FAQ_ANSWER_5": "可根据流量、在线设备数和节点类型三个维度对比：基础版 100GB/月、3 台设备；旗舰版 300GB/月、5 台设备并带专线优化；团队版 1000GB/月、20 台设备并支持定制路由。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐选择。",
+          "AI_FAQ_QUESTION_1": "HG云每个套餐支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "基础版和旗舰版在节点类型上有什么区别？",
+          "AI_FAQ_QUESTION_3": "HG云套餐可以按月付费还是必须按年？",
+          "AI_FAQ_QUESTION_4": "HG云客户端支持哪些操作系统？",
+          "AI_FAQ_QUESTION_5": "如何判断自己适合哪一档套餐？",
+          "AI_FAQ_TITLE": "常见问题解答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qvxlm.cn",
+    "host": "qvxlm.cn"
+  },
+  "file_hashes": {
+    "index.html": "721f6eea8086bd2c748f359ea45ba35519cf9789c6e8d8bb87679c8ad4b78ee8",
+    "sitemap.xml": "918e9b188d1eef3d3d38eb546ef54446e7f49598fb99afe270a516678683ec44",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e463d66be7d1b7bb7c08be2a2b07c664706fdc1ed471986fbd7fc1ed5eb12ddd",
+    "robots.txt": "de23e2d1ffab6f366b9fddd5707eed19ce6f5ef12582a14086fd0c741d5af27d",
+    "7d31e1ffe2697a54ddaeb36fa69b9c2d.txt": "3b9c73f6f873c84c728c6154cbbe1471e9f293eb582b350423b9d54f677208a7"
+  },
+  "revision": "188b5d05b604de90ef8bd0a36c5aa4f96839342f043f6cfcfeab760510cec7dd"
+}
